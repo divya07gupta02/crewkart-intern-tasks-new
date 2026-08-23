@@ -44,3 +44,8 @@ next-env.d.ts
 
 # local database
 /dev.db
+
+# local AI tool folders
+/.agents/
+/.claude/
+/.windsurf/
